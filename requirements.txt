@@ -1,0 +1,12 @@
+gradio
+requests
+smolagents
+huggingface_hub
+duckduckgo-search
+gradio
+pandas
+ddgs
+litellm
+markdownify
+requests
+wikipedia-api
